@@ -14,6 +14,9 @@ class LinkedList {
 	     this.length = 1
 	 }
 
+    push(){
+        
+    }
 
    printList() {
         let temp = this.head;
